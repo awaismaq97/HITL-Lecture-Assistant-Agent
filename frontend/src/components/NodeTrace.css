@@ -1,0 +1,86 @@
+.node-trace {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.trace-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.trace-header h3 {
+  font-size: 1.25rem;
+  margin: 0;
+  color: #e2e8f0;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.trace-console {
+  flex: 1;
+  background: rgba(15, 23, 42, 0.8);
+  border-radius: 8px;
+  padding: 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.875rem;
+  overflow-y: auto;
+  max-height: 600px;
+}
+
+.trace-empty {
+  color: #64748b;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.trace-logs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.trace-log-entry {
+  padding: 8px 12px;
+  background: rgba(30, 41, 59, 0.5);
+  border-left: 3px solid #3b82f6;
+  border-radius: 4px;
+  color: #cbd5e1;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.trace-log-entry:hover {
+  background: rgba(30, 41, 59, 0.8);
+}
+
+/* Scrollbar styling */
+.trace-console::-webkit-scrollbar {
+  width: 6px;
+}
+
+.trace-console::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+  border-radius: 3px;
+}
+
+.trace-console::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 3px;
+}
+
+.trace-console::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
